@@ -1,0 +1,85 @@
+{
+  "header": {
+    "services": "Our Services",
+    "login": "Login"
+  },
+
+  "about": {
+    "title": "About Us",
+    "description": "We are a leading Omani company specializing in security, safety, and smart systems, with a highly skilled and experienced local team. With over 10 years of expertise, we provide innovative solutions tailored to meet customer needs, ensuring fast execution and high-quality service. We take pride in the services we have delivered over the years and continuously strive to exceed customer expectations with cutting-edge solutions."
+  },
+
+  "services": {
+    "title": "Our Services",
+    "list": [
+      "Access Points Installation",
+      "surveillance camera systems",
+      "Sound Systems",
+      "protections siren systems",
+      "Smart Lighting Control",
+      "Lighting",
+      "Smart Finger Solutions"
+    ]
+  },
+  "hero": {
+    "h1": "Welcome to Redlink",
+    "h2": "For a safer life",
+    "b1": "Get a Quote"
+  },
+
+  "hikvision": {
+    "title": "Hikvision Security Solutions",
+    "desc": "Leading provider of smart surveillance, access control, and security solutions.",
+    "servicesTitle": "Our Hikvision Solutions",
+    "services": [
+      {
+        "title": "CCTV Surveillance",
+        "desc": "Advanced Hikvision CCTV cameras for high-definition security monitoring."
+      },
+      {
+        "title": "Intercom Systems",
+        "desc": "Seamless video and audio intercom solutions for homes and businesses."
+      },
+      {
+        "title": "Smart Access Control",
+        "desc": "Secure access control systems with facial recognition and card authentication."
+      },
+      {
+        "title": "Network Video Recorders (NVR)",
+        "desc": "Reliable Hikvision NVRs for 24/7 recording and cloud monitoring."
+      },
+      {
+        "title": "Alarm & Intrusion Detection",
+        "desc": "Protect your assets with smart intrusion alarms and security systems."
+      }
+    ],
+    "ctaTitle": "Secure Your Business with Hikvision",
+    "ctaDesc": "Contact us today for a consultation on the best security solutions.",
+    "ctaButton": "Get a Free Consultation"
+  },
+  "workflow": {
+    "title": "Our Workflow",
+    "step1": "Analyse Client Requirements",
+    "step2": "Select the Best Solutions",
+    "step3": "Technical & Financial Study",
+    "step4": "Contracting with Client",
+    "step5": "Monitoring Site at Every Stage",
+    "step6": "Delivery & Installation",
+    "step7": "Project Handover",
+    "step8": "Client Follow-up & Maintenance"
+  },
+  "clients": {
+    "title": "Our Clients"
+  },
+  "partners": {
+    "title": "Our Partners"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Reach out to us for smart solutions.",
+    "copyright": "© {{year}} {{name}} | Developed by {{company}}. All Rights Reserved."
+  },
+  "QButton": {
+    "title": "Contact Us"
+  }
+}
