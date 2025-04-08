@@ -12,13 +12,13 @@
   "services": {
     "title": "Our Services",
     "list": [
-      "Access Points Installation",
-      "surveillance camera systems",
+      "WIFI Network",
+      "surveillance camera",
       "Sound Systems",
-      "protections siren systems",
-      "Smart Lighting Control",
+      "protection siren systems",
+      "Smart Home",
       "Lighting",
-      "Smart Finger Solutions"
+      "Access Control"
     ]
   },
   "hero": {

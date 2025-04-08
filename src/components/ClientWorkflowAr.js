@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
+import HeroBg from '../assets/background.jpg'; // Replace with your image path
 
 const ClientWorkflowAr = () => {
   const { t } = useTranslation();
@@ -16,7 +17,13 @@ const ClientWorkflowAr = () => {
   ];
 
   return (
-    <div className="py-12 px-4 bg-gray-100 text-center rtl">
+    <div className="py-12 px-4 bg-gray-100 text-center rtl"
+    style={{
+      backgroundImage: `url(${HeroBg})`,
+      backgroundSize: 'cover',
+      backgroundPosition: 'center',
+      backgroundRepeat: 'no-repeat',
+    }}>
       <h2 className="text-3xl font-bold text-gray-900 mb-8">
         {t('workflow.title')}
       </h2>

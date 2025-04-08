@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c52764fa.css",
+    "main.js": "/static/js/main.736740b6.js",
+    "static/media/BG.jpeg": "/static/media/BG.07642e556d955afecb60.jpeg",
+    "static/media/LOGO2.png": "/static/media/LOGO2.37406aca4eea577b3641.png",
+    "static/media/c.png": "/static/media/c.505bd6015fc4a5774506.png",
+    "static/media/R.png": "/static/media/R.fb4cf937d7b11221d3be.png",
+    "static/media/6.png": "/static/media/6.395a8f5c122ad8c67f4a.png",
+    "static/media/5.png": "/static/media/5.9bcc1e3951fb2ae41083.png",
+    "static/media/access-control.jpg": "/static/media/access-control.b26e6ea252cd199728ce.jpg",
+    "static/media/2.jpg": "/static/media/2.425e59913b51058364fd.jpg",
+    "static/media/7.jpg": "/static/media/7.f06dd57436e22105e8c1.jpg",
+    "static/media/cctv.png": "/static/media/cctv.68d0f2816c46241c62b4.png",
+    "static/media/finger.png": "/static/media/finger.612db736a19c6f7ffc96.png",
+    "static/media/axis.png": "/static/media/axis.615c7c30222e45e77461.png",
+    "static/media/8.png": "/static/media/8.aa913720d45411684188.png",
+    "static/media/intercom.png": "/static/media/intercom.f6d2a8b4031a985e4966.png",
+    "static/media/tis.png": "/static/media/tis.2bac18ed62926c70f89a.png",
+    "static/media/hik.png": "/static/media/hik.3299329369fe0008d4e4.png",
+    "static/media/nvr.jpg": "/static/media/nvr.397d01601429850a7886.jpg",
+    "static/media/hero.webp": "/static/media/hero.336b3234760b097ea63a.webp",
+    "static/media/speaker.png": "/static/media/speaker.c3d3474f6152d41ee8c0.png",
+    "static/media/bose1.png": "/static/media/bose1.7cbd773cb6816dd55bd0.png",
+    "static/media/light.png": "/static/media/light.06f728c2410abd34185b.png",
+    "static/media/siren.png": "/static/media/siren.3bd38b8458ab77cd566a.png",
+    "static/media/zkt.png": "/static/media/zkt.2d2ca553eaffdfea7713.png",
+    "index.html": "/index.html",
+    "main.c52764fa.css.map": "/static/css/main.c52764fa.css.map",
+    "main.736740b6.js.map": "/static/js/main.736740b6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c52764fa.css",
+    "static/js/main.736740b6.js"
+  ]
+}

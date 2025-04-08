@@ -9,6 +9,7 @@ import OurClients from './components/OurClients';
 import OurPartners from './components/OurPartners';
 import Contact from './components/Contact';
 import Login from './components/Login';
+import FeedBack from './components/FeedBack';
 
 import Hikvision from './components/services/Hikvision';
 import SoundSystems from './components/services/SoundSystems';
@@ -62,6 +63,7 @@ function App() {
         <Route path="/smart-control" element={<SmartControl />} />
         <Route path="/access-points" element={<AccessPoints />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/feedback" element={<FeedBack />} />
       </Routes>
     </Router>
   );
