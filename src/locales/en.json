@@ -81,5 +81,49 @@
   },
   "QButton": {
     "title": "Contact Us"
+  },
+  "Testimonials": {
+    "title": "FeedBack",
+    "Prev": "← Prev",
+    "Next": "Next →"
+  },
+  "sound": {
+    "title": "Sound Systems",
+    "desc": "Deliver immersive audio experiences with our advanced sound system solutions designed for homes, businesses, and government properties.",
+    "servicesTitle": "Our Sound System Solutions",
+    "services": [
+      {
+        "title": "Indoor Speakers",
+        "desc": "Enjoy crisp, immersive sound indoors with our premium speakers, perfect for homes, offices, and meeting rooms."
+      },
+      {
+        "title": "Outdoor Speakers",
+        "desc": "Durable and weatherproof speakers that bring music and announcements to your gardens, patios, and outdoor venues."
+      },
+      {
+        "title": "Audio Amplifiers",
+        "desc": "Powerful amplifiers that ensure your sound system delivers consistent and high-quality audio throughout your space."
+      },
+      {
+        "title": "Conference Audio Systems",
+        "desc": "Enhance communication with professional-grade audio systems tailored for meetings, conferences, and events."
+      },
+      {
+        "title": "Smart Audio Integration",
+        "desc": "Seamlessly integrate your audio setup with smart home or building systems, enabling app and voice control."
+      }
+    ],
+    "ctaTitle": "Upgrade Your Sound Experience",
+    "ctaDesc": "Contact us today to design and install a premium sound system for your space.",
+    "ctaButton": "Get a Free Consultation"
+  },
+
+  "feedback": {
+    "title": "how was our service?",
+    "name": "Name",
+    "serviceType": "Service Type",
+    "phone": "Phone Number",
+    "comment": "Comment",
+    "rating": "Your Rating"
   }
 }

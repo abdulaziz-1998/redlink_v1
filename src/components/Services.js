@@ -1,11 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
-// import light from '../assets/light.png';
-// import speaker from '../assets/speaker.png';
-import finger from '../assets/finger.png';
-import tis from '../assets/tis.png';
-import siren from '../assets/siren.png';
 import network from '../assets/icon1.png';
 import light from '../assets/icon2.png';
 import intercom from '../assets/icon3.png';
@@ -22,7 +17,7 @@ const Services = () => {
     { name: t('services.list.0'), path: '/access-points', img: network },
     { name: t('services.list.1'), path: '/hikvision', img: cctv },
     { name: t('services.list.2'), path: '/sound-systems', img: speaker },
-    { name: t('services.list.3'), path: '/business-solutions', img: sheild },
+    { name: t('services.list.3'), path: '/smoke-detection', img: sheild },
     { name: t('services.list.4'), path: '/smoke-detection', img: phoneHouse },
     { name: t('services.list.5'), path: '/smart-lighting', img: light },
     { name: t('services.list.6'), path: '/smart-lighting', img: intercom }, // ✅ Service with an image
