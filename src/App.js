@@ -17,7 +17,7 @@ import BusinessSolutions from './components/services/BusinessSolutions';
 import SmokeDetection from './components/services/SmokeDetection';
 import SmartControl from './components/services/SmartControl';
 import AccessPoints from './components/services/AccessPoints';
-
+import Testimonials from "./components/Testimonials"
 import ClientWorkflowEn from './components/ClientWorkflowEn';
 import ClientWorkflowAr from './components/ClientWorkflowAr';
 
@@ -41,6 +41,7 @@ function Home() {
     <>
       <Hero />
       <About />
+      <Testimonials />
       <Services />
       {isArabic ? <ClientWorkflowAr /> : <ClientWorkflowEn />}
       <OurClients />
