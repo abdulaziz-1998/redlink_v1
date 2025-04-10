@@ -3,8 +3,8 @@ import { useTranslation } from 'react-i18next';
 
 // Import Images
 import HeroImage from '../../assets/hikvision/hero.webp';
-import CCTVImage from '../../assets/hikvision/cctv.png';
-import IntercomImage from '../../assets/hikvision/intercom.png';
+import CCTVImage from '../../assets/hikvision/bCAM.webp';
+import IntercomImage from '../../assets/hikvision/intercom1.png';
 import AccessControlImage from '../../assets/hikvision/access-control.jpg';
 import NVRImage from '../../assets/hikvision/nvr.jpg';
 // import AlarmImage from '../../assets/hikvision/alarm.jpg';
@@ -19,20 +19,20 @@ const HikvisionServices = () => {
       image: CCTVImage,
     },
     {
-      title: t('hikvision.services.1.title'),
-      desc: t('hikvision.services.1.desc'),
-      image: IntercomImage,
-    },
-    {
-      title: t('hikvision.services.2.title'),
-      desc: t('hikvision.services.2.desc'),
-      image: AccessControlImage,
-    },
-    {
       title: t('hikvision.services.3.title'),
       desc: t('hikvision.services.3.desc'),
       image: NVRImage,
     },
+    // {
+    //   title: t('hikvision.services.1.title'),
+    //   desc: t('hikvision.services.1.desc'),
+    //   image: IntercomImage,
+    // },
+    // {
+    //   title: t('hikvision.services.2.title'),
+    //   desc: t('hikvision.services.2.desc'),
+    //   image: AccessControlImage,
+    // }
     // {
     //   title: t('hikvision.services.4.title'),
     //   desc: t('hikvision.services.4.desc'),
