@@ -10,6 +10,9 @@ import OurPartners from './components/OurPartners';
 import Contact from './components/Contact';
 import Login from './components/Login';
 import FeedBack from './components/FeedBack';
+import TestimonialsCarousel from './components/Testimonials';
+import ClientWorkflowEn from './components/ClientWorkflowEn';
+import ClientWorkflowAr from './components/ClientWorkflowAr';
 
 import Hikvision from './components/services/Hikvision';
 import SoundSystems from './components/services/SoundSystems';
@@ -17,10 +20,10 @@ import BusinessSolutions from './components/services/BusinessSolutions';
 import SmokeDetection from './components/services/SmokeDetection';
 import SmartControl from './components/services/SmartControl';
 import AccessPoints from './components/services/AccessPoints';
-import TestimonialsCarousel from "./components/Testimonials"
-import ClientWorkflowEn from './components/ClientWorkflowEn';
-import ClientWorkflowAr from './components/ClientWorkflowAr';
+import AccessControl from './components/services/AccessControll';
+import Lighting from './components/services/Lighting';
 
+// Lighting;
 function Home() {
   const { i18n } = useTranslation();
   const [isArabic, setIsArabic] = useState(i18n.language === 'ar');
@@ -63,6 +66,8 @@ function App() {
         <Route path="/smoke-detection" element={<SmokeDetection />} />
         <Route path="/smart-control" element={<SmartControl />} />
         <Route path="/access-points" element={<AccessPoints />} />
+        <Route path="/access-control" element={<AccessControl />} />
+        <Route path="/lighting" element={<Lighting />} />
         <Route path="/login" element={<Login />} />
         <Route path="/feedback" element={<FeedBack />} />
       </Routes>

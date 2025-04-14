@@ -4,8 +4,7 @@ import { useTranslation } from 'react-i18next';
 // Import Images
 import HeroImage from '../../assets/hikvision/hero.webp';
 import CCTVImage from '../../assets/hikvision/bCAM.webp';
-import IntercomImage from '../../assets/hikvision/intercom1.png';
-import AccessControlImage from '../../assets/hikvision/access-control.jpg';
+
 import NVRImage from '../../assets/hikvision/nvr.jpg';
 // import AlarmImage from '../../assets/hikvision/alarm.jpg';
 

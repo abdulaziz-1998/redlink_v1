@@ -1,8 +1,7 @@
-
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { FaPhone, FaEnvelope, FaWhatsapp, FaInstagram } from 'react-icons/fa';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faInstagram } from '@fortawesome/free-brands-svg-icons';
 
 const Contact = () => {
@@ -19,13 +18,14 @@ const Contact = () => {
         {/* WhatsApp Section */}
         <div className="flex flex-col items-center space-y-4">
           <a
-            href="https://wa.me/96879969971"
+            href="https://wa.me/96894944341"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center space-x-3 hover:text-red-400 transition"
           >
             <FaWhatsapp className="text-green-400 text-2xl" />
-            <span>+968 7996 9971</span>
+            {/* <span>+968 7996 9971</span> */}
+            <span>+968 9494 4341</span>
           </a>
 
           <a
@@ -35,6 +35,7 @@ const Contact = () => {
             className="flex items-center space-x-3 hover:text-red-400 transition"
           >
             <FaWhatsapp className="text-green-400 text-2xl" />
+            {/* <span>+968 9739 0037</span> */}
             <span>+968 9739 0037</span>
           </a>
         </div>
@@ -66,7 +67,11 @@ const Contact = () => {
             rel="noopener noreferrer"
             className="flex items-center space-x-3 hover:text-red-400 transition"
           >
-            <FontAwesomeIcon icon={faInstagram} style={{ color: "#c31313" }} fontSize="30px" />
+            <FontAwesomeIcon
+              icon={faInstagram}
+              style={{ color: '#c31313' }}
+              fontSize="30px"
+            />
 
             <span>@RedlinkOman</span>
           </a>
@@ -105,6 +110,5 @@ const Contact = () => {
 };
 
 export default Contact;
-
 
 // AIzaSyBLOokE4pFZJ02d_FLzID3oWn4VzJWYMfM

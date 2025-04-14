@@ -18,9 +18,9 @@ const Services = () => {
     { name: t('services.list.1'), path: '/hikvision', img: cctv },
     { name: t('services.list.2'), path: '/sound-systems', img: speaker },
     { name: t('services.list.3'), path: '/smoke-detection', img: sheild },
-    { name: t('services.list.4'), path: '/smoke-detection', img: phoneHouse },
-    { name: t('services.list.5'), path: '/smart-lighting', img: light },
-    { name: t('services.list.6'), path: '/smart-lighting', img: intercom }, // ✅ Service with an image
+    { name: t('services.list.4'), path: '/smart-control', img: phoneHouse },
+    { name: t('services.list.5'), path: '/lighting', img: light },
+    { name: t('services.list.6'), path: '/access-control', img: intercom }, // ✅ Service with an image
   ];
 
   return (
