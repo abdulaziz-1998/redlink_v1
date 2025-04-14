@@ -118,6 +118,129 @@
     "ctaButton": "Get a Free Consultation"
   },
 
+  "alarm": {
+    "title": "Alarm Systems",
+    "desc": "We provide integrated alarm system solutions to ensure round-the-clock protection for homes and government buildings.",
+    "servicesTitle": "Alarm System Services",
+    "services": [
+      {
+        "title": "Motion Detector",
+        "desc": "Advanced sensors to detect any unusual movement in protected areas."
+      },
+      {
+        "title": "Smoke Detector",
+        "desc": "Sensors that detect smoke in its early stages to alert you before a fire spreads, helping protect lives and property."
+      },
+      {
+        "title": "Sound Alarm",
+        "desc": "Instant loud alerts to warn and deter intruders."
+      },
+      {
+        "title": "Control Panel",
+        "desc": "A smart central panel that allows you to manage all alarm devices easily."
+      },
+      {
+        "title": "Keypad",
+        "desc": "An intelligent keypad used to control the alarm system."
+      }
+    ],
+    "ctaTitle": "Keep Your Home Safe",
+    "ctaDesc": "Contact us to design and install an alarm system tailored to your security needs.",
+    "ctaButton": "Get a Free Consultation"
+  },
+  "accessControl": {
+    "title": "Access Control Systems",
+    "desc": "We offer advanced access control solutions for homes, businesses, and government buildings to enhance security and convenience.",
+    "servicesTitle": "Our Access Control Services",
+    "services": [
+      {
+        "title": "Smart Outdoor Doorbell",
+        "desc": "A smart device equipped with a camera and night vision, allowing you to see who’s at the door via a mobile app—even when you're not home."
+      },
+      {
+        "title": "Indoor Intercom Screen",
+        "desc": "A screen that lets you see and speak with visitors at the door, with remote door unlocking capability."
+      }
+    ],
+    "ctaTitle": "Secure Your Property with Smart Access",
+    "ctaDesc": "Contact us today to get a tailored access control system that fits your needs.",
+    "ctaButton": "Book a Free Consultation"
+  },
+  "lighting": {
+    "title": "Lighting Systems",
+    "desc": "We provide consultation and lighting design services to highlight the beauty of your space.",
+    "servicesTitle": "Lighting Services",
+    "services": [
+      {
+        "title": "Spot Light",
+        "desc": "CRI > 95, Beam Angle: (24°, 36°, 55°), (7W, 12W)"
+      },
+      {
+        "title": "Spot Light",
+        "desc": "CRI > 90, Beam Angle: 50°, 10W"
+      },
+      {
+        "title": "Panel Light",
+        "desc": "CRI > 90, Beam Angle: 120°, (10W, 15W)"
+      },
+      {
+        "title": "Double Height Light",
+        "desc": "CRI > 90, Beam Angle: 24°, 10W"
+      }
+    ],
+    "ctaTitle": "Make Your Lighting Smarter",
+    "ctaDesc": "Contact us now to design a smart lighting system that fits your daily needs.",
+    "ctaButton": "Book Your Free Consultation"
+  },
+  "accessPoints": {
+    "title": "Internet Networks",
+    "desc": "We provide complete internet network solutions for indoor and outdoor areas in homes, businesses, and government buildings.",
+    "servicesTitle": "Internet Services",
+    "services": [
+      {
+        "title": "Outdoor Wi-Fi Extender (TP-Link)",
+        "desc": "Enhance Wi-Fi signal coverage in your garden."
+      },
+      {
+        "title": "Outdoor Wi-Fi Extender (Aruba)",
+        "desc": "Enhance Wi-Fi signal coverage in your garden."
+      },
+      {
+        "title": "Indoor Wi-Fi Extender (Aruba)",
+        "desc": "Enhance Wi-Fi signal coverage inside your home."
+      }
+    ],
+    "ctaTitle": "Make Your Lighting Smarter",
+    "ctaDesc": "Contact us now to design a smart lighting system that fits your daily needs.",
+    "ctaButton": "Book Your Free Consultation"
+  },
+  "tis": {
+    "title": "Smart Home",
+    "desc": "We offer smart home systems that include lighting control, motion sensors, smart switches, and centralized automation",
+    "servicesTitle": "Internet Services",
+    "services": [
+      {
+        "title": "20-Channel Light Control Device",
+        "desc": "This device allows linking and controlling different parts of the house via a single platform."
+      },
+      {
+        "title": "Saturn 5.7 Touch Screen",
+        "desc": "This screen is used to control all lighting channels connected to the network."
+      },
+      {
+        "title": "Lighting Control Panel",
+        "desc": "This panel is used to control lighting in specific areas like halls, rooms, and home junctions."
+      },
+      {
+        "title": "10-Function Motion Sensor",
+        "desc": "A multifunctional motion sensor combining smart control and security in one efficient device."
+      }
+    ],
+    "ctaTitle": "Make Your Lighting Smarter",
+    "ctaDesc": "Contact us now to design a smart lighting system that fits your daily needs.",
+    "ctaButton": "Book Your Free Consultation"
+  },
+
   "feedback": {
     "title": "how was our service?",
     "name": "Name",
