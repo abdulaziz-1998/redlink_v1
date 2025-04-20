@@ -28,9 +28,9 @@
   },
 
   "hikvision": {
-    "title": "Hikvision Security Solutions",
+    "title": "CCTV Solutions",
     "desc": "Leading provider of smart surveillance, access control, and security solutions.",
-    "servicesTitle": "Our Hikvision Solutions",
+    "servicesTitle": "CCTV Solutions",
     "services": [
       {
         "title": "CCTV Surveillance",
@@ -51,6 +51,11 @@
       {
         "title": "Alarm & Intrusion Detection",
         "desc": "Protect your assets with smart intrusion alarms and security systems."
+      }
+    ],
+    "categories": [
+      {
+        "title": "CCTV Surveillance"
       }
     ],
     "ctaTitle": "Secure Your Business with Hikvision",
@@ -119,17 +124,17 @@
   },
 
   "alarm": {
-    "title": "Alarm Systems",
-    "desc": "We provide integrated alarm system solutions to ensure round-the-clock protection for homes and government buildings.",
+    "title": "Security Alarm Systems",
+    "desc": "We provide integrated alarm system solutions to ensure 24/7 protection for homes and government buildings.",
     "servicesTitle": "Alarm System Services",
     "services": [
       {
         "title": "Motion Detector",
-        "desc": "Advanced sensors to detect any unusual movement in protected areas."
+        "desc": "Advanced sensors that detect any unusual movement in secured areas."
       },
       {
         "title": "Smoke Detector",
-        "desc": "Sensors that detect smoke in its early stages to alert you before a fire spreads, helping protect lives and property."
+        "desc": "Sensors that detect smoke at early stages to alert you before a fire escalates, protecting lives and property."
       },
       {
         "title": "Sound Alarm",
@@ -137,11 +142,27 @@
       },
       {
         "title": "Control Panel",
-        "desc": "A smart central panel that allows you to manage all alarm devices easily."
+        "desc": "A smart central panel that allows easy management and control of all alarm devices."
       },
       {
-        "title": "Keypad",
-        "desc": "An intelligent keypad used to control the alarm system."
+        "title": "Keypad Panel",
+        "desc": "A smart keypad used to control the alarm system."
+      },
+      {
+        "title": "Gas Leak Detector",
+        "desc": "Installed in gas pipelines, this device is used to detect gas leaks."
+      },
+      {
+        "title": "Gas Shut-Off Device",
+        "desc": "Installed in gas pipelines, this device is used to shut off the gas supply."
+      }
+    ],
+    "categories": [
+      {
+        "title": "Fire and Burglary Systems"
+      },
+      {
+        "title": "Gas Detection Systems"
       }
     ],
     "ctaTitle": "Keep Your Home Safe",
@@ -150,22 +171,75 @@
   },
   "accessControl": {
     "title": "Access Control Systems",
-    "desc": "We offer advanced access control solutions for homes, businesses, and government buildings to enhance security and convenience.",
+    "desc": "We provide advanced access control solutions for homes, businesses, and government buildings to enhance security and convenience.",
     "servicesTitle": "Our Access Control Services",
     "services": [
       {
         "title": "Smart Outdoor Doorbell",
-        "desc": "A smart device equipped with a camera and night vision, allowing you to see who’s at the door via a mobile app—even when you're not home."
+        "desc": "A smart device equipped with a camera and night vision, allowing you to see and monitor who’s at the door via a mobile app—even when you’re not home."
       },
       {
-        "title": "Indoor Intercom Screen",
-        "desc": "A screen that lets you see and speak with visitors at the door, with remote door unlocking capability."
+        "title": "7-Inch Indoor Intercom Screen",
+        "desc": "A screen that lets you see visitors at the door, communicate with them visually, and open the door remotely."
+      },
+      {
+        "title": "10-Inch Indoor Intercom Screen",
+        "desc": "A screen that lets you see visitors at the door, communicate with them visually, and open the door remotely."
+      },
+      {
+        "title": "Indoor Intercom Screen with Outdoor Camera (Panasonic)",
+        "desc": "A screen that lets you see visitors at the door, communicate with them visually, and open the door remotely."
+      },
+      {
+        "title": "Indoor Intercom Screen with Outdoor Camera (Hikvision)",
+        "desc": "A screen that lets you see visitors at the door, communicate with them visually, and open the door remotely."
+      },
+      {
+        "title": "PBX Telephone Exchange Unit",
+        "desc": "Used to manage and interconnect multiple telephones within a building or office."
+      },
+      {
+        "title": "Wall-Mounted Telephone Device",
+        "desc": "Used for communication between devices across the network."
+      },
+      {
+        "title": "Attendance System (ZKTeco)",
+        "desc": "This device is used to record employee attendance and check-in/out times in businesses."
+      },
+      {
+        "title": "Attendance System (Hikvision)",
+        "desc": "This device is used to record employee attendance and check-in/out times in businesses."
+      },
+      {
+        "title": "Mechanical Lock for Outdoor Door",
+        "desc": "This lock is installed on small outdoor gates at home for secure manual locking."
       }
     ],
-    "ctaTitle": "Secure Your Property with Smart Access",
-    "ctaDesc": "Contact us today to get a tailored access control system that fits your needs.",
+    "categories": [
+      {
+        "title": "IP Intercom"
+      },
+      {
+        "title": "Analog Intercom"
+      },
+      {
+        "title": "Smart DoorLock"
+      },
+      {
+        "title": "Normal DoorLock"
+      },
+      {
+        "title": "Attendance"
+      },
+      {
+        "title": "PABX System"
+      }
+    ],
+    "ctaTitle": "Secure Your Property with Smart Access Systems",
+    "ctaDesc": "Contact us today for a customized access control system tailored to your needs.",
     "ctaButton": "Book a Free Consultation"
   },
+
   "lighting": {
     "title": "Lighting Systems",
     "desc": "We provide consultation and lighting design services to highlight the beauty of your space.",
@@ -186,6 +260,10 @@
       {
         "title": "Double Height Light",
         "desc": "CRI > 90, Beam Angle: 24°, 10W"
+      },
+      {
+        "title": "Step Light",
+        "desc": "CRI > 80, Beam Angle: 90°, 5W"
       }
     ],
     "ctaTitle": "Make Your Lighting Smarter",
@@ -194,51 +272,95 @@
   },
   "accessPoints": {
     "title": "Internet Networks",
-    "desc": "We provide complete internet network solutions for indoor and outdoor areas in homes, businesses, and government buildings.",
+    "desc": "We provide comprehensive internet network solutions for indoor and outdoor coverage in homes, businesses, and government buildings.",
     "servicesTitle": "Internet Services",
     "services": [
+      {
+        "title": "Ceiling Indoor Wi-Fi Extender (Aruba)",
+        "desc": "Boosts Wi-Fi signal coverage inside the house."
+      },
+      {
+        "title": "Wall-Mounted Indoor Wi-Fi Extender (Aruba)",
+        "desc": "Strengthens the Wi-Fi signal across the structure of the house."
+      },
       {
         "title": "Outdoor Wi-Fi Extender (TP-Link)",
-        "desc": "Enhance Wi-Fi signal coverage in your garden."
+        "desc": "Extends Wi-Fi signal coverage outdoors."
       },
       {
-        "title": "Outdoor Wi-Fi Extender (Aruba)",
-        "desc": "Enhance Wi-Fi signal coverage in your garden."
+        "title": "Network Switch (HikVision)",
+        "desc": "Distributes and manages the internet network across all connected devices."
       },
       {
-        "title": "Indoor Wi-Fi Extender (Aruba)",
-        "desc": "Enhance Wi-Fi signal coverage inside your home."
+        "title": "Network Switch (Cisco)",
+        "desc": "Distributes and manages the internet network across all connected devices."
+      },
+      {
+        "title": "Network Switch (D-Link)",
+        "desc": "Distributes and manages the internet network across all connected devices."
+      },
+      {
+        "title": "Network Switch (TP-Link)",
+        "desc": "Distributes and manages the internet network across all connected devices."
       }
     ],
-    "ctaTitle": "Make Your Lighting Smarter",
-    "ctaDesc": "Contact us now to design a smart lighting system that fits your daily needs.",
+    "categories": [
+      {
+        "title": "Wi-Fi Extenders"
+      },
+      {
+        "title": "Network Switches"
+      }
+    ],
+    "ctaTitle": "Choose Your Internet Smartly",
+    "ctaDesc": "Contact us now to design a smart internet network that suits your daily needs.",
     "ctaButton": "Book Your Free Consultation"
   },
+
   "tis": {
     "title": "Smart Home",
-    "desc": "We offer smart home systems that include lighting control, motion sensors, smart switches, and centralized automation",
-    "servicesTitle": "Internet Services",
+    "desc": "We offer smart home systems including lighting control, motion sensors, and smart switches.",
+    "servicesTitle": "Smart Home Services",
     "services": [
       {
-        "title": "20-Channel Light Control Device",
-        "desc": "This device allows linking and controlling different parts of the house via a single platform."
+        "title": "20-Channel Lighting Controller",
+        "desc": "This device allows different parts of the home to be connected and controlled from a single platform."
       },
       {
         "title": "Saturn 5.7 Touch Screen",
-        "desc": "This screen is used to control all lighting channels connected to the network."
+        "desc": "This screen is used to control all smart systems."
       },
       {
-        "title": "Lighting Control Panel",
-        "desc": "This panel is used to control lighting in specific areas like halls, rooms, and home junctions."
+        "title": "Lighting Control Switches",
+        "desc": "Used to control lighting in designated areas such as living rooms, bedrooms, and hallway junctions."
       },
       {
         "title": "10-Function Motion Sensor",
-        "desc": "A multifunctional motion sensor combining smart control and security in one efficient device."
+        "desc": "A multi-functional motion sensor that combines security and smart control with high efficiency."
+      },
+      {
+        "title": "Wireless Lighting Control Switches",
+        "desc": "Used to control lighting in designated areas such as living rooms, bedrooms, and hallway junctions."
+      },
+      {
+        "title": "Wireless Lighting Control Switches",
+        "desc": "Used to control lighting in designated areas such as living rooms, bedrooms, and hallway junctions."
       }
     ],
-    "ctaTitle": "Make Your Lighting Smarter",
-    "ctaDesc": "Contact us now to design a smart lighting system that fits your daily needs.",
-    "ctaButton": "Book Your Free Consultation"
+    "categories": [
+      {
+        "title": "Wired"
+      },
+      {
+        "title": "Wireless Zigbee"
+      },
+      {
+        "title": "Wireless Wi-Fi"
+      }
+    ],
+    "ctaTitle": "Make your home control smarter",
+    "ctaDesc": "Contact us to design a smart system tailored to your daily needs.",
+    "ctaButton": "Book your free consultation"
   },
 
   "feedback": {
