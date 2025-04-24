@@ -367,6 +367,18 @@
     "title": "how was our service?",
     "name": "Name",
     "serviceType": "Service Type",
+    "subServiceType": "Choose a Service",
+    "services": [
+      {
+        "title": "Servicing"
+      },
+      {
+        "title": "Installation"
+      },
+      {
+        "title": "Configuration"
+      }
+    ],
     "phone": "Phone Number",
     "comment": "Comment",
     "rating": "Your Rating"

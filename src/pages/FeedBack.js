@@ -79,10 +79,20 @@ const Feedback = () => {
             className="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-red-500 focus:border-red-500"
             required
           >
-            <option value="">Select a service</option>
-            <option value="Installation">Installation</option>
-            <option value="Configuration">Configuration</option>
-            <option value="Servicing">Servicing</option>
+            <option value="">{t('feedback.subServiceType')}</option>
+            {/* <option value="Installation">
+              Installation {t('feedback.services.1.title')}
+            </option> */}
+            <option value={t('feedback.services.1.title')}>
+              {t('feedback.services.1.title')}
+            </option>
+            <option value={t('feedback.services.2.title')}>
+              {t('feedback.services.2.title')}
+            </option>
+            {/* <option value="Configuration">Configuration</option> */}
+            <option value={t('feedback.services.0.title')}>
+              {t('feedback.services.0.title')}
+            </option>
           </select>
         </label>
 
