@@ -382,5 +382,23 @@
     "phone": "Phone Number",
     "comment": "Comment",
     "rating": "Your Rating"
+  },
+  "RequestService": {
+    "title": "Request Service",
+    "name": "Name",
+    "phone": "Phone Number",
+    "serviceType": "Service Type",
+    "subServiceType": "Choose a Service",
+    "location": "Location",
+    "problem": "Problem",
+    "services": [
+      {
+        "title": "Servicing"
+      },
+      {
+        "title": "Configuration"
+      }
+    ],
+    "submit": "Submit Request"
   }
 }

@@ -379,5 +379,23 @@
     "phone": "رقم الهاتف",
     "comment": "التعليق",
     "rating": "تقييمك"
+  },
+  "RequestService": {
+    "title": "طلب خدمة",
+    "name": "الأسم الكريم",
+    "phone": "رقم الهاتف",
+    "serviceType": "نوع الخدمة",
+    "subServiceType": "اختار نوع الخدمة",
+    "location": "رابط الموقع",
+    "problem": "المشكلة",
+    "services": [
+      {
+        "title": "الصيانة"
+      },
+      {
+        "title": "البرمجة"
+      }
+    ],
+    "submit": "تقديم الطلب"
   }
 }

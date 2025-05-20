@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import { useTranslation } from 'react-i18next';
+import API_ENDPOINTS from '../somewhere/dontlook';
 
 const Feedback = () => {
   const { t } = useTranslation();
@@ -35,7 +36,7 @@ const Feedback = () => {
     };
 
     try {
-      await axios.post('http://127.0.0.1:5055/api/feedback/add', payload);
+      await axios.post(API_ENDPOINTS.feedback.add, payload);
       alert('Thank you for your feedback!');
       navigate('/');
     } catch (err) {

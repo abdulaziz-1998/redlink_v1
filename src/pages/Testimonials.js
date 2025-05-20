@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { useTranslation } from 'react-i18next';
-
+import API_ENDPOINTS from '../somewhere/dontlook';
 const TestimonialsCarousel = () => {
   const [feedback, setFeedback] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -10,7 +10,7 @@ const TestimonialsCarousel = () => {
   useEffect(() => {
     const fetchFeedback = async () => {
       try {
-        const res = await axios.get('http://127.0.0.1:5000/api/feedback/all');
+        const res = await axios.get(API_ENDPOINTS.feedback.all);
         const approved = res.data.filter((f) => f.approval === 'Approved');
         setFeedback(approved);
       } catch (err) {

@@ -10,6 +10,7 @@ import OurPartners from './pages/OurPartners';
 import Contact from './pages/Contact';
 import Login from './pages/Login';
 import FeedBack from './pages/FeedBack';
+import RequestService from './pages/RequestService';
 import TestimonialsCarousel from './pages/Testimonials';
 import ClientWorkflowEn from './pages/ClientWorkflowEn';
 import ClientWorkflowAr from './pages/ClientWorkflowAr';
@@ -70,9 +71,10 @@ function App() {
         <Route path="/access-points" element={<AccessPoints />} />
         <Route path="/access-control" element={<AccessControl />} />
         <Route path="/lighting" element={<Lighting />} />
-        <Route path="/feedback" element={<FeedBack />} />
         <Route path="/login" element={<Login />} />
         <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/feedback" element={<FeedBack />} />
+        <Route path="/request-service" element={<RequestService />} />
       </Routes>
     </Router>
   );
