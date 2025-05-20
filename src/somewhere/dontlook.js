@@ -1,7 +1,7 @@
 import { update } from '@react-spring/web';
 
-const BASE_URL = 'http://localhost:5000/api';
-// const BASE_URL = 'https://redlink.om/api/api';
+// const BASE_URL = 'http://localhost:5000/api';
+const BASE_URL = 'https://redlink.om/api/api';
 
 const API_ENDPOINTS = {
   services: {
